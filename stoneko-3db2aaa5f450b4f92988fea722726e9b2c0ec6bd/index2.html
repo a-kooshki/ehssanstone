@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Ehsnestone | Stone Slabs</title>
-    <meta name="description" content="Ehsnestone -تولید و صادرات اسلب سنگ ساختمان لوکس | سنگ مرمریت,سنگ اسلب دهبید ,سنگ دهبید">
+    <meta name="description" content="Ehsnestone -تولید  و صادرات سنگ اسلب ساحتمان | سنگ مرمریت,سنگ اسلب دهبید ,سنگ دهبید">
     <meta name="keywords" content="سنگ مرمریت,سنگ اسلب,اسلب ,سنگ دهبید" >
 
     <!-- Fonts -->
@@ -1183,6 +1183,47 @@
             text-decoration: underline;
         }
 
+        .reviews-list {
+            display: grid;
+            gap: 1rem;
+        }
+
+        .review-card {
+            border: 1px solid var(--glass-border);
+            border-radius: 14px;
+            padding: 1rem;
+            background: rgba(255, 255, 255, 0.03);
+        }
+
+        .review-card-header {
+            display: flex;
+            justify-content: space-between;
+            gap: 0.75rem;
+            margin-bottom: 0.4rem;
+            flex-wrap: wrap;
+        }
+
+        .review-author {
+            font-weight: 700;
+            color: #fff;
+        }
+
+        .review-company {
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+        }
+
+        .review-rating {
+            color: #ffd166;
+            letter-spacing: 0.08em;
+            white-space: nowrap;
+        }
+
+        .review-message {
+            color: var(--text);
+            line-height: 1.9;
+        }
+
         /* Contact Section Responsive */
         @media (max-width: 992px) {
             #contact .grid {
@@ -1307,6 +1348,7 @@
                 <a href="#gallery"><span class="lang-text" data-fa="گالری" data-en="Gallery" data-ar="معرض الصور">گالری</span></a>
                 <a href="#team"><span class="lang-text" data-fa="تیم ما" data-en="Our Team" data-ar="فريقنا">تیم ما</span></a>
                 <a href="#clients"><span class="lang-text" data-fa="مشتریان" data-en="Clients" data-ar="عملائنا">مشتریان</span></a>
+                <a href="#reviews"><span class="lang-text" data-fa="نظرات" data-en="Reviews" data-ar="التقييمات">نظرات</span></a>
                 <a href="#contact"><span class="lang-text" data-fa="تماس" data-en="Contact" data-ar="اتصل">تماس</span></a>
 
                 <div class="lang-switch">
@@ -1328,14 +1370,14 @@
         <div class="hero-content">
           <!-- <h1 class="lang-text" data-fa="Ehsnestone" data-en="Ehsnestone" data-ar="إحسان ستون">Ehsnestone</h1> -->
             <p class="lang-text"
-               data-fa="تولید و صادرات اسلب سنگ ساختمان لوکس"
-               data-en="Manufacturing and Exporting Luxury Building Stone Slabs"
-               data-ar="تصنيع وتصدير ألواح الحجر الفاخرة للبناء">تولید و صادرات اسلب سنگ ساختمان لوکس</p>
+               data-fa="تولید  و صادرات سنگ اسلب ساحتمان"
+               data-en="Production and Export of Building Stone Slabs"
+               data-ar="إنتاج وتصدير ألواح حجر البناء">تولید  و صادرات سنگ اسلب ساحتمان</p>
             <div class="divider"></div>
             <p class="lang-text"
-               data-fa="از معادن برتر ایران تا پروژه‌های بین‌المللی — فراوری تخصصی سنگ مرمریت دهبید"
-               data-en="From Iran's premium quarries to international projects — Specialized processing of Dehbid marble"
-               data-ar="من أفضل محاجر إيران إلى المشاريع الدولية — معالجة متخصصة لرخام دهبيد">از معادن برتر ایران تا پروژه‌های بین‌المللی — فراوری تخصصی سنگ مرمریت دهبید</p>
+               data-fa="از معادن برتر ایران تا پروژه‌های بین‌المللی — فراوری تخصصی سنگ مرمریت کرم دهبید"
+               data-en="From Iran's premium quarries to international projects — Specialized processing of Dehbid Cream marble"
+               data-ar="من أفضل محاجر إيران إلى المشاريع الدولية — معالجة متخصصة لرخام دهبيد الكريمي">از معادن برتر ایران تا پروژه‌های بین‌المللی — فراوری تخصصی سنگ مرمریت کرم دهبید</p>
         </div>
     </section>
 
@@ -1810,6 +1852,58 @@
         </div>
     </section>
  --->
+    <!-- Reviews Section -->
+    <section id="reviews">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <h2>
+                    <span class="lang-text" data-fa="نظرات" data-en="Customer" data-ar="آراء">نظرات</span>
+                    <span class="lang-text" data-fa="مشتریان" data-en="Reviews" data-ar="العملاء">مشتریان</span>
+                </h2>
+                <div class="divider"></div>
+                <p class="section-subtitle lang-text"
+                   data-fa="تجربه همکاری مشتریان را بخوانید و نظر خود را برای بررسی و تایید ثبت کنید"
+                   data-en="Read customer experiences and submit your review for moderation and approval"
+                   data-ar="اقرأ تجارب العملاء وسجل رأيك للمراجعة والموافقة"></p>
+            </div>
+
+            <div class="grid" style="grid-template-columns: 1.3fr 1fr; gap: 2rem; align-items: start;">
+                <div class="glass-card" data-aos="fade-up">
+                    <div id="reviewsList" class="reviews-list"></div>
+                    <p id="reviewsEmpty" class="lang-text" data-fa="هنوز نظری تایید نشده است." data-en="No approved reviews yet." data-ar="لا توجد مراجعات معتمدة حتى الآن." style="color: var(--text-secondary);"></p>
+                </div>
+
+                <div class="glass-card" data-aos="fade-up" data-aos-delay="120">
+                    <form id="reviewForm" action="submit-review.php" method="POST">
+                        <div class="form-group">
+                            <input type="text" name="name" required placeholder="نام شما / Your Name">
+                        </div>
+                        <div class="form-group">
+                            <input type="text" name="company" placeholder="شرکت (اختیاری) / Company (Optional)">
+                        </div>
+                        <div class="form-group">
+                            <select name="rating" required>
+                                <option value="" disabled selected class="lang-text" data-fa="امتیاز" data-en="Rating" data-ar="التقييم">امتیاز</option>
+                                <option value="5">5 ★</option>
+                                <option value="4">4 ★</option>
+                                <option value="3">3 ★</option>
+                                <option value="2">2 ★</option>
+                                <option value="1">1 ★</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea name="message" rows="4" required placeholder="نظر شما / Your Review"></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn">
+                            <span class="lang-text" data-fa="ثبت نظر" data-en="Submit Review" data-ar="إرسال التقييم">ثبت نظر</span>
+                        </button>
+                        <p id="reviewStatus" style="margin-top:1rem; color:var(--text-secondary);"></p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- Contact Section -->
     <section id="contact">
         <div class="container">
@@ -1869,17 +1963,6 @@
                 </div>
                 <div class="form-group">
                     <input type="tel" name="phone" placeholder="شماره تماس / Phone">
-                </div>
-                <div class="form-group">
-                    <select name="stone_type" required>
-                        <option value="" disabled selected class="lang-text" data-fa="نوع سنگ مورد نظر" data-en="Stone Type" data-ar="نوع الحجر">نوع سنگ مورد نظر</option>
-                        <option value="مرمر" class="lang-text" data-fa="مرمر" data-en="Marble" data-ar="رخام">مرمر</option>
-                        <option value="گرانیت" class="lang-text" data-fa="گرانیت" data-en="Granite" data-ar="جرانيت">گرانیت</option>
-                        <option value="تراورتن" class="lang-text" data-fa="تراورتن" data-en="Travertine" data-ar="ترافرتين">تراورتن</option>
-                        <option value="کوارتزایت" class="lang-text" data-fa="کوارتزایت" data-en="Quartzite" data-ar="كوارتزايت">کوارتزایت</option>
-                        <option value="اونیکس" class="lang-text" data-fa="اونیکس" data-en="Onyx" data-ar="أونيكس">اونیکس</option>
-                        <option value="سایر" class="lang-text" data-fa="سایر" data-en="Other" data-ar="آخر">سایر</option>
-                    </select>
                 </div>
                 <div class="form-group">
                     <textarea name="message" rows="5" placeholder="پیام شما / Your Message" required></textarea>
@@ -1979,6 +2062,7 @@
                     <a href="#process" class="lang-text" data-fa="فرآیند" data-en="Process" data-ar="العملية">فرآیند</a>
                     <a href="#team" class="lang-text" data-fa="تیم ما" data-en="Our Team" data-ar="فريقنا">تیم ما</a>
                     <a href="#clients" class="lang-text" data-fa="مشتریان" data-en="Clients" data-ar="عملائنا">مشتریان</a>
+                    <a href="#reviews" class="lang-text" data-fa="نظرات" data-en="Reviews" data-ar="التقييمات">نظرات</a>
                     <a href="#contact" class="lang-text" data-fa="تماس" data-en="Contact" data-ar="اتصل">تماس</a>
                 </div>
             </div>
@@ -2235,6 +2319,112 @@
                 }
             });
         });
+        const reviewForm = document.getElementById('reviewForm');
+        const reviewStatus = document.getElementById('reviewStatus');
+        const reviewsList = document.getElementById('reviewsList');
+        const reviewsEmpty = document.getElementById('reviewsEmpty');
+
+        function renderReviews(items) {
+            if (!reviewsList || !reviewsEmpty) return;
+            reviewsList.innerHTML = '';
+
+            if (!items.length) {
+                reviewsEmpty.style.display = 'block';
+                return;
+            }
+
+            reviewsEmpty.style.display = 'none';
+            items.forEach(review => {
+                const card = document.createElement('article');
+                card.className = 'review-card';
+                const rating = '★'.repeat(Number(review.rating || 5));
+
+                card.innerHTML = `
+                    <div class="review-card-header">
+                        <div>
+                            <div class="review-author">${review.name}</div>
+                            ${review.company ? `<div class="review-company">${review.company}</div>` : ''}
+                        </div>
+                        <div class="review-rating" aria-label="rating">${rating}</div>
+                    </div>
+                    <p class="review-message">${review.message}</p>
+                `;
+                reviewsList.appendChild(card);
+            });
+        }
+
+        async function loadApprovedReviews() {
+            if (!reviewsList) return;
+            try {
+                const response = await fetch('reviews.php', { headers: { 'Accept': 'application/json' } });
+                const result = await response.json();
+                if (response.ok && result.success && Array.isArray(result.reviews)) {
+                    renderReviews(result.reviews);
+                }
+            } catch (err) {
+                // silent fail
+            }
+        }
+
+        if (reviewForm) {
+            reviewForm.addEventListener('submit', async function (e) {
+                e.preventDefault();
+                const activeLang = localStorage.getItem('lang') || 'fa';
+                const messages = {
+                    loading: {
+                        fa: 'در حال ثبت نظر...',
+                        en: 'Submitting review...',
+                        ar: 'جاري إرسال التقييم...'
+                    },
+                    success: {
+                        fa: 'نظر شما ثبت شد و پس از تایید نمایش داده می‌شود.',
+                        en: 'Your review was submitted and will be shown after approval.',
+                        ar: 'تم إرسال تقييمك وسيتم عرضه بعد الموافقة.'
+                    },
+                    error: {
+                        fa: 'ثبت نظر ناموفق بود. لطفاً دوباره تلاش کنید.',
+                        en: 'Could not submit review. Please try again.',
+                        ar: 'تعذر إرسال التقييم. يرجى المحاولة مرة أخرى.'
+                    }
+                };
+
+                reviewStatus.style.color = 'var(--text-secondary)';
+                reviewStatus.textContent = messages.loading[activeLang];
+
+                const payload = {
+                    name: this.elements.name.value.trim(),
+                    company: this.elements.company.value.trim(),
+                    rating: this.elements.rating.value,
+                    message: this.elements.message.value.trim()
+                };
+
+                try {
+                    const response = await fetch(this.action, {
+                        method: 'POST',
+                        headers: {
+                            'Content-Type': 'application/json',
+                            'Accept': 'application/json'
+                        },
+                        body: JSON.stringify(payload)
+                    });
+
+                    const result = await response.json();
+                    if (!response.ok || !result.success) {
+                        throw new Error(result.message || 'Request failed');
+                    }
+
+                    this.reset();
+                    reviewStatus.style.color = '#9CFF9C';
+                    reviewStatus.textContent = messages.success[activeLang];
+                } catch (error) {
+                    reviewStatus.style.color = '#ff9c9c';
+                    reviewStatus.textContent = messages.error[activeLang];
+                }
+            });
+        }
+
+        loadApprovedReviews();
+
         if (contactForm) {
             contactForm.addEventListener('submit', async function(e) {
                 e.preventDefault();
@@ -2265,7 +2455,6 @@
                     name: this.elements.name.value.trim(),
                     email: this.elements.email.value.trim(),
                     phone: this.elements.phone.value.trim(),
-                    stone_type: this.elements.stone_type.value,
                     message: this.elements.message.value.trim(),
                     _subject: 'New message from ehsnestone.com contact form'
                 };

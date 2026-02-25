@@ -22,3 +22,19 @@
 ### فونت سفارشی (از فایل ZIP)
 - فایل زیپ فونت را در مسیر `fonts/` اکسترکت کنید.
 - نام فایل‌ها را به `ehsan-font.woff2` یا `ehsan-font.ttf` بگذارید تا به‌صورت خودکار در سایت اعمال شود.
+
+
+### سیستم نظردهی کاربران
+- `submit-review.php`: ثبت نظر کاربر با وضعیت `pending`
+- `reviews.php`: نمایش فقط نظرات تاییدشده در سایت
+- `review-moderate.php`: تایید/رد نظر توسط ادمین (نیازمند `admin_key`)
+- داده‌ها در `data/reviews.json` ذخیره می‌شود.
+
+نمونه تایید نظر:
+```bash
+curl -X POST https://your-domain/review-moderate.php \
+  -H 'Content-Type: application/json' \
+  -d '{"admin_key":"YOUR_KEY","id":"REVIEW_ID","action":"approve"}'
+```
+
+> پیشنهاد امنیتی: مقدار `REVIEW_ADMIN_KEY` را در تنظیمات محیط هاست تنظیم کنید.

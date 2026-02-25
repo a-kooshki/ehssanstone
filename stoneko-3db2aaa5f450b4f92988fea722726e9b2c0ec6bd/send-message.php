@@ -20,10 +20,9 @@ if (!is_array($input)) {
 $name = trim($input['name'] ?? '');
 $email = trim($input['email'] ?? '');
 $phone = trim($input['phone'] ?? '');
-$stoneType = trim($input['stone_type'] ?? '');
 $message = trim($input['message'] ?? '');
 
-if ($name === '' || $email === '' || $stoneType === '' || $message === '') {
+if ($name === '' || $email === '' || $message === '') {
     http_response_code(422);
     echo json_encode([
         'success' => false,
@@ -48,7 +47,7 @@ $body = "New message from website contact form:\n\n";
 $body .= "Name: {$name}\n";
 $body .= "Email: {$email}\n";
 $body .= "Phone: {$phone}\n";
-$body .= "Stone Type: {$stoneType}\n\n";
+$body .= "\n";
 $body .= "Message:\n{$message}\n";
 
 $cleanName = str_replace(["\r", "\n"], '', $name);
