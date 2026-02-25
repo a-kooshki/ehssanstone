@@ -1,6 +1,8 @@
 <?php
 header('Content-Type: application/json; charset=utf-8');
 
+require_once __DIR__ . '/contact-storage.php';
+
 if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
     http_response_code(405);
     echo json_encode([
@@ -20,10 +22,9 @@ if (!is_array($input)) {
 $name = trim($input['name'] ?? '');
 $email = trim($input['email'] ?? '');
 $phone = trim($input['phone'] ?? '');
-$stoneType = trim($input['stone_type'] ?? '');
 $message = trim($input['message'] ?? '');
 
-if ($name === '' || $email === '' || $stoneType === '' || $message === '') {
+if ($name === '' || $email === '' || $message === '') {
     http_response_code(422);
     echo json_encode([
         'success' => false,
@@ -48,11 +49,20 @@ $body = "New message from website contact form:\n\n";
 $body .= "Name: {$name}\n";
 $body .= "Email: {$email}\n";
 $body .= "Phone: {$phone}\n";
-$body .= "Stone Type: {$stoneType}\n\n";
+$body .= "\n";
 $body .= "Message:\n{$message}\n";
 
 $cleanName = str_replace(["\r", "\n"], '', $name);
 $cleanEmail = str_replace(["\r", "\n"], '', $email);
+
+append_contact_message([
+    'id' => bin2hex(random_bytes(8)),
+    'name' => htmlspecialchars($cleanName, ENT_QUOTES, 'UTF-8'),
+    'email' => htmlspecialchars($cleanEmail, ENT_QUOTES, 'UTF-8'),
+    'phone' => htmlspecialchars($phone, ENT_QUOTES, 'UTF-8'),
+    'message' => htmlspecialchars($message, ENT_QUOTES, 'UTF-8'),
+    'created_at' => gmdate('c')
+]);
 
 $headers = [];
 $headers[] = 'MIME-Version: 1.0';
